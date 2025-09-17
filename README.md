@@ -1,9 +1,7 @@
 ### Hi there 👋
 
-- 🔭 I’m currently working as a Research Professor in [Soongsil University, South Korea](https://eng.ssu.ac.kr/). 
-- 👯 I’m looking to collaborate on lightweight deep learning (model compression) based research. 
-
----
+- 🔭 I’m currently working as a Researcher at [KETI (Korea Electronics Technology Institute), South Korea](https://www.keti.re.kr/eng/).  
+- 👯 I’m looking to collaborate on lightweight deep learning (model compression) based research.
 
 ### Languages and tools 💬
 
