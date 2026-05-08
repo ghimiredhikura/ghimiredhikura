@@ -23,7 +23,10 @@ I am especially interested in methods that are not only accurate, but also **lig
 
 ---
 
-## Research Interests
+<details>
+<summary><strong>Research Interests</strong></summary>
+
+<br />
 
 <table>
 <tr>
@@ -72,18 +75,28 @@ I am especially interested in methods that are not only accurate, but also **lig
 </tr>
 </table>
 
+</details>
+
 ---
 
-## Current Focus
+<details>
+<summary><strong>Current Focus</strong></summary>
+
+<br />
 
 - Developing **efficient LiDAR-only 3D object detection** methods for edge deployment.
 - Designing **lightweight and real-time perception models** for autonomous and industrial systems.
 - Exploring **structured pruning** and stability-driven subnetwork search for efficient neural networks.
 - Building robust **fire/smoke detection and temporal verification** pipelines for real-world surveillance video.
 
+</details>
+
 ---
 
-## Selected Research Themes
+<details>
+<summary><strong>Selected Research Themes</strong></summary>
+
+<br />
 
 | Theme | What I Work On |
 |---|---|
@@ -93,32 +106,36 @@ I am especially interested in methods that are not only accurate, but also **lig
 | **Vision for Safety** | Fire/smoke detection, false-alarm reduction, temporal verification, hard-negative learning |
 | **Applied AI Systems** | Industrial vision, agricultural segmentation, stereo/depth perception, robotics perception |
 
+</details>
+
 ---
 
 ## Tech Stack
 
 <div align="center">
 
-### Languages
+### Core Focus
+![LiDAR](https://img.shields.io/badge/LiDAR-3D%20Detection-0F766E?style=for-the-badge)
+![BEV](https://img.shields.io/badge/BEV-Perception-0E7490?style=for-the-badge)
+![Compression](https://img.shields.io/badge/Model-Compression-1D4ED8?style=for-the-badge)
+![Pruning](https://img.shields.io/badge/Structured-Pruning-CA8A04?style=for-the-badge)
+![Realtime](https://img.shields.io/badge/Real--Time-Vision-374151?style=for-the-badge)
+
+### Core Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-orange?style=for-the-badge)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
-
-### Deep Learning & Vision
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Ultralytics](https://img.shields.io/badge/Ultralytics-YOLO-111F68?style=for-the-badge)
-![MMDetection3D](https://img.shields.io/badge/MMDetection3D-3D%20Vision-blue?style=for-the-badge)
-![OpenPCDet](https://img.shields.io/badge/OpenPCDet-LiDAR%203D-green?style=for-the-badge)
+![OpenPCDet](https://img.shields.io/badge/OpenPCDet-LiDAR%203D-15803D?style=for-the-badge)
+![MMDetection3D](https://img.shields.io/badge/MMDetection3D-3D%20Vision-2563EB?style=for-the-badge)
 
-### Deployment & Tools
+### Deployment & Systems
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 ![TensorRT](https://img.shields.io/badge/TensorRT-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![OpenVINO](https://img.shields.io/badge/OpenVINO-0071C5?style=for-the-badge)
+![NCNN](https://img.shields.io/badge/NCNN-Mobile%20Inference-DC2626?style=for-the-badge)
+![Jetson](https://img.shields.io/badge/NVIDIA-Jetson-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+![ROS2](https://img.shields.io/badge/ROS2-Robotics-22314E?style=for-the-badge&logo=ros&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 </div>
@@ -129,12 +146,12 @@ I am especially interested in methods that are not only accurate, but also **lig
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ghimiredhikura&show_icons=true&theme=default&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ghimiredhikura&layout=compact&theme=default&hide_border=true" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ghimiredhikura&theme=github" alt="GitHub profile summary" />
 
 <br />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ghimiredhikura&hide_border=true" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ghimiredhikura&theme=github" alt="Top languages by repository" />
+<img width="49%" src="https://streak-stats.demolab.com?user=ghimiredhikura&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
 
