@@ -1,107 +1,157 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="168" viewBox="0 0 900 168" role="img" aria-labelledby="title desc">
-  <title id="title">Research in perception, model efficiency and edge inference</title>
-  <desc id="desc">Three technical illustrations: a LiDAR point cloud with a 3D bounding box, a neural network with pruned channels, and an embedded processor with inference signals.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="336" viewBox="0 0 900 168" role="img" aria-labelledby="title desc">
+  <title id="title">Six areas of AI research and engineering</title>
+  <desc id="desc">A compact illustrated overview of 2D and 3D perception, robotics and autonomy, model compression, edge AI and inference, remote sensing and multispectral imaging, and healthcare and biomedical AI.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="#122B3A"/>
       <stop offset="1" stop-color="#101D2D"/>
     </linearGradient>
-    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
-      <path d="M20 0H0V20" fill="none" stroke="#A5C3D8" stroke-opacity=".07" stroke-width="1"/>
-    </pattern>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop stop-color="#7DD3FC"/>
-      <stop offset=".5" stop-color="#5EEAD4"/>
-      <stop offset="1" stop-color="#F9D18A"/>
+      <stop offset=".2" stop-color="#BDB4FE"/>
+      <stop offset=".4" stop-color="#5EEAD4"/>
+      <stop offset=".6" stop-color="#F9D18A"/>
+      <stop offset=".8" stop-color="#A3E5B0"/>
+      <stop offset="1" stop-color="#F9B5CE"/>
     </linearGradient>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <path d="M18 0H0V18" fill="none" stroke="#A5C3D8" stroke-opacity=".065"/>
+    </pattern>
   </defs>
 
   <rect x=".5" y=".5" width="899" height="167" rx="12" fill="url(#background)" stroke="#466578"/>
   <rect x="1" y="1" width="898" height="166" rx="11" fill="url(#grid)"/>
-  <path d="M24 11H876" stroke="url(#accent)" stroke-width="2" stroke-linecap="round"/>
-  <path d="M300 32V137M600 32V137" stroke="#466578" stroke-opacity=".65"/>
+  <path d="M17 8H883" fill="none" stroke="url(#accent)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M300 18V150M600 18V150M18 84H882" fill="none" stroke="#526E80" stroke-opacity=".62"/>
 
-  <!-- LiDAR point cloud and a wireframe object detection box. -->
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Perception: stereo / LiDAR reconstruction with a 3D detection box. -->
+  <g transform="translate(23 20)" fill="none" stroke-linecap="round" stroke-linejoin="round">
     <g stroke="#426074" stroke-width="1">
-      <path d="M36 93L150 48L265 93L150 121Z M64 82L178 109M91 70L207 107M119 59L237 101M64 101L178 59M92 109L207 70M121 116L237 82" opacity=".56"/>
-      <path d="M36 93L150 121L265 93" stroke-dasharray="3 5"/>
-      <path d="M49 111L93 83M49 111L175 87M49 111L245 72" stroke="#7DD3FC" stroke-opacity=".5" stroke-dasharray="3 5"/>
+      <path d="M0 36L49 15L105 36L48 55Z M14 30L68 48M29 24L84 43M17 42L69 22M32 48L87 29"/>
+      <path d="M5 50L38 32M5 50L72 38M5 50L100 26" stroke="#7DD3FC" stroke-opacity=".5" stroke-dasharray="2 3"/>
     </g>
-    <g fill="#7DD3FC" stroke="none" opacity=".85">
-      <circle cx="64" cy="90" r="1.5"/><circle cx="78" cy="96" r="2"/><circle cx="90" cy="85" r="1.8"/>
-      <circle cx="94" cy="99" r="1.6"/><circle cx="106" cy="74" r="1.4"/><circle cx="111" cy="92" r="2"/>
-      <circle cx="121" cy="102" r="1.5"/><circle cx="127" cy="83" r="1.8"/><circle cx="137" cy="95" r="1.5"/>
-      <circle cx="149" cy="85" r="1.4"/><circle cx="156" cy="106" r="1.8"/><circle cx="170" cy="98" r="1.9"/>
-      <circle cx="181" cy="87" r="1.5"/><circle cx="193" cy="94" r="2"/><circle cx="202" cy="83" r="1.4"/>
-      <circle cx="212" cy="98" r="1.8"/><circle cx="223" cy="85" r="1.8"/><circle cx="237" cy="92" r="1.7"/>
-      <circle cx="249" cy="88" r="1.5"/><circle cx="52" cy="101" r="1.4"/><circle cx="77" cy="109" r="1.5"/>
-      <circle cx="103" cy="108" r="1.5"/><circle cx="157" cy="115" r="1.5"/><circle cx="228" cy="108" r="1.5"/>
+    <g stroke="#7DD3FC" stroke-width="1.5">
+      <path d="M28 18L62 7L88 17L54 28Z M28 18V36L54 46L88 34V17M54 28V46" fill="#7DD3FC" fill-opacity=".07"/>
+      <path d="M62 7V25L28 36M62 25L88 34" stroke-dasharray="3 3" opacity=".64"/>
+      <circle cx="5" cy="50" r="2.5" fill="#122B3A"/>
     </g>
-    <g stroke="#7DD3FC" stroke-width="1.8">
-      <path d="M101 64L164 43L215 59L152 82Z M101 64V98L152 112L215 90V59 M152 82V112" fill="#7DD3FC" fill-opacity=".035"/>
-      <path d="M164 43V77L101 98M164 77L215 90" stroke-dasharray="4 4" opacity=".64"/>
-      <path d="M112 66L132 60L155 67L135 74Z M173 56L188 61L169 68" stroke-width="1.2" opacity=".75"/>
+    <g fill="#B9EBFE" stroke="none" opacity=".9">
+      <circle cx="13" cy="37" r="1.2"/><circle cx="23" cy="42" r="1.4"/><circle cx="31" cy="30" r="1.3"/>
+      <circle cx="38" cy="24" r="1.5"/><circle cx="43" cy="37" r="1.4"/><circle cx="49" cy="31" r="1.2"/>
+      <circle cx="55" cy="19" r="1.6"/><circle cx="65" cy="28" r="1.4"/><circle cx="73" cy="23" r="1.3"/>
+      <circle cx="79" cy="31" r="1.5"/><circle cx="85" cy="42" r="1.4"/><circle cx="97" cy="35" r="1.3"/>
+      <circle cx="53" cy="49" r="1.2"/><circle cx="67" cy="43" r="1.1"/><circle cx="21" cy="33" r="1.2"/>
     </g>
-    <g fill="#B9EBFE" stroke="none">
-      <circle cx="117" cy="79" r="2"/><circle cx="134" cy="85" r="2"/><circle cx="143" cy="71" r="1.6"/>
-      <circle cx="160" cy="67" r="2"/><circle cx="176" cy="73" r="1.8"/><circle cx="191" cy="68" r="2"/>
-      <circle cx="201" cy="78" r="1.8"/><circle cx="154" cy="91" r="2"/>
-    </g>
-    <path d="M40 111H58M49 102V120" stroke="#7DD3FC" stroke-width="1.7"/>
-    <circle cx="49" cy="111" r="4" fill="#122B3A" stroke="#7DD3FC" stroke-width="1.8"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600">
+    <text x="142" y="42" fill="#B9EBFE">2D / 3D</text>
+    <text x="142" y="61" fill="#E5EEF5">Perception</text>
   </g>
 
-  <!-- Structured pruning: active connections and two removed channels. -->
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <g stroke="#6D8999" stroke-width="1.3" opacity=".52" stroke-dasharray="3 5">
-      <path d="M352 51L414 77L476 51L548 84 M352 84L414 77L476 117L548 84 M352 117L414 77 M414 44L476 51M414 110L476 117"/>
+  <!-- Robotics: articulated manipulator, gripper and workpiece. -->
+  <g transform="translate(324 19)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#506D81" stroke-width="1.15">
+      <path d="M0 53H105 M64 50H105M71 51V56M98 51V56"/>
+      <path d="M77 37H94V49H77Z" stroke-dasharray="2 3"/>
     </g>
-    <g stroke="#5EEAD4" stroke-width="1.6" opacity=".83">
-      <path d="M352 51L414 44L476 84L548 68 M352 51L414 110L476 84L548 101 M352 84L414 44 M352 84L414 110 M352 117L414 44 M352 117L414 110"/>
+    <g stroke="#BDB4FE" stroke-width="1.5">
+      <rect x="8" y="47" width="27" height="5" rx="1.5" fill="#323B56"/>
+      <path d="M15 47V39H28V47" fill="#323B56"/>
+      <path d="M22 38L42 10M42 10L65 22M65 22H82" stroke="#BDB4FE" stroke-width="7" opacity=".33"/>
+      <path d="M22 38L42 10L65 22H82" stroke-width="2.2"/>
+      <circle cx="22" cy="38" r="4.6" fill="#223449"/>
+      <circle cx="42" cy="10" r="5.1" fill="#223449"/>
+      <circle cx="65" cy="22" r="4.1" fill="#223449"/>
+      <path d="M82 22V28M76 29H88M77 29V35L80 38M87 29V35L84 38" stroke-width="1.8"/>
+      <rect x="79" y="41" width="9" height="8" rx="1" fill="#BDB4FE" fill-opacity=".2"/>
     </g>
-    <g stroke="#7DE9D6" stroke-width="1.8" fill="#163F45">
-      <circle cx="352" cy="51" r="6"/><circle cx="352" cy="84" r="6"/><circle cx="352" cy="117" r="6"/>
-      <circle cx="414" cy="44" r="7"/><circle cx="414" cy="110" r="7"/><circle cx="476" cy="84" r="7"/>
-      <circle cx="548" cy="68" r="6"/><circle cx="548" cy="101" r="6"/>
-    </g>
-    <g stroke="#839BAB" stroke-width="1.4" fill="#182F3E">
-      <circle cx="414" cy="77" r="7" stroke-dasharray="2 3"/>
-      <circle cx="476" cy="51" r="7" stroke-dasharray="2 3"/>
-      <circle cx="476" cy="117" r="7" stroke-dasharray="2 3"/>
-      <path d="M411 74L417 80M417 74L411 80M473 48L479 54M479 48L473 54M473 114L479 120M479 114L473 120" stroke="#A3B6C1"/>
-    </g>
-    <path d="M381 31H497" stroke="#5EEAD4" stroke-width="1.2" stroke-dasharray="2 5" opacity=".4"/>
+    <path d="M95 22Q101 28 95 34M99 18Q108 28 99 38" stroke="#BDB4FE" stroke-width="1.15" stroke-opacity=".66"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600">
+    <text x="442" y="42" fill="#D7D2FF">Robotics &amp;</text>
+    <text x="442" y="61" fill="#E5EEF5">Autonomy</text>
   </g>
 
-  <!-- Edge processor with board traces, compute blocks, and a latency waveform. -->
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="642" y="35" width="124" height="92" rx="8" fill="#192D3A" stroke="#496477"/>
-    <g stroke="#F9D18A" stroke-width="1.5" opacity=".8">
-      <path d="M668 55H658V45H648M668 67H654V64H646M668 79H648M668 91H656V106H648M668 103H658V117H648"/>
-      <path d="M739 55H750V45H759M739 67H754V64H760M739 79H760M739 91H753V106H760M739 103H750V117H759"/>
-      <path d="M681 47V40M695 47V40M709 47V40M723 47V40M681 115V122M695 115V122M709 115V122M723 115V122"/>
+  <!-- Model compression: sparse network, with removed neurons. -->
+  <g transform="translate(625 20)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#6D8999" stroke-width="1.15" opacity=".58" stroke-dasharray="2 3">
+      <path d="M8 9L38 28L68 10L100 18M8 47L38 28L68 46L100 38M8 28H38M38 8L68 10M38 48L68 46"/>
     </g>
-    <g fill="#F9D18A" stroke="none">
-      <circle cx="648" cy="45" r="2"/><circle cx="646" cy="64" r="2"/><circle cx="648" cy="79" r="2"/><circle cx="648" cy="106" r="2"/><circle cx="648" cy="117" r="2"/>
-      <circle cx="759" cy="45" r="2"/><circle cx="760" cy="64" r="2"/><circle cx="760" cy="79" r="2"/><circle cx="760" cy="106" r="2"/><circle cx="759" cy="117" r="2"/>
+    <g stroke="#71E5CA" stroke-width="1.3" opacity=".9">
+      <path d="M8 9L38 8L68 28L100 18M8 9L38 48L68 28L100 38M8 28L38 8M8 28L38 48M8 47L38 8M8 47L38 48"/>
     </g>
-    <rect x="668" y="47" width="71" height="68" rx="6" fill="#253D46" stroke="#F9D18A" stroke-width="1.7"/>
-    <rect x="680" y="59" width="47" height="44" rx="3" fill="#122B3A" stroke="#F9D18A" stroke-opacity=".8"/>
-    <g fill="#F9D18A" fill-opacity=".27" stroke="#F9D18A" stroke-width="1.2">
-      <rect x="686" y="65" width="14" height="13" rx="1.5"/><rect x="707" y="65" width="14" height="13" rx="1.5"/>
-      <rect x="686" y="84" width="14" height="13" rx="1.5"/><rect x="707" y="84" width="14" height="13" rx="1.5"/>
+    <g stroke="#71E5CA" stroke-width="1.5" fill="#20464A">
+      <circle cx="8" cy="9" r="3.6"/><circle cx="8" cy="28" r="3.6"/><circle cx="8" cy="47" r="3.6"/>
+      <circle cx="38" cy="8" r="4.2"/><circle cx="38" cy="48" r="4.2"/><circle cx="68" cy="28" r="4.2"/>
+      <circle cx="100" cy="18" r="3.6"/><circle cx="100" cy="38" r="3.6"/>
     </g>
-    <path d="M766 81H784" stroke="#F9D18A" stroke-width="1.3" stroke-dasharray="2 4"/>
-    <rect x="785" y="48" width="72" height="65" rx="5" fill="#192D3A" stroke="#496477"/>
-    <path d="M796 59V102H846M807 60V102M819 60V102M831 60V102M843 60V102M796 72H846M796 83H846M796 94H846" stroke="#587484" stroke-opacity=".45"/>
-    <path d="M796 93H803L808 78L815 88L823 67L831 83L838 74L846 79" stroke="#F9D18A" stroke-width="2"/>
-    <circle cx="846" cy="79" r="2.5" fill="#F9D18A" stroke="none"/>
+    <g stroke="#8FA6B5" stroke-width="1" fill="#182F3E">
+      <circle cx="38" cy="28" r="4.3" stroke-dasharray="1.5 2"/><circle cx="68" cy="10" r="4.3" stroke-dasharray="1.5 2"/>
+      <circle cx="68" cy="46" r="4.3" stroke-dasharray="1.5 2"/>
+      <path d="M36.2 26.2L39.8 29.8M39.8 26.2L36.2 29.8M66.2 8.2L69.8 11.8M69.8 8.2L66.2 11.8M66.2 44.2L69.8 47.8M69.8 44.2L66.2 47.8"/>
+    </g>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600">
+    <text x="742" y="42" fill="#A7F3D0">Model</text>
+    <text x="742" y="61" fill="#E5EEF5">Compression</text>
   </g>
 
-  <g font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" text-anchor="middle" letter-spacing=".35">
-    <text x="150" y="148" fill="#B9EBFE">2D / 3D Perception</text>
-    <text x="450" y="148" fill="#A7F3D0">Model Compression</text>
-    <text x="750" y="148" fill="#FFE4AF">Edge Inference</text>
+  <!-- Embedded inference: processor with circuit traces and live output. -->
+  <g transform="translate(24 96)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="3" width="61" height="55" rx="5" fill="#192D3A" stroke="#496477"/>
+    <g stroke="#F9D18A" stroke-width="1.2" opacity=".83">
+      <path d="M17 16H10V9H7M17 25H7M17 34H7M17 43H10V52H7M48 16H55V9H59M48 25H59M48 34H59M48 43H55V52H59M23 12V6M31 12V6M40 12V6M23 49V55M31 49V55M40 49V55"/>
+    </g>
+    <rect x="17" y="12" width="31" height="37" rx="3" fill="#263C44" stroke="#F9D18A" stroke-width="1.5"/>
+    <g fill="#F9D18A" fill-opacity=".22" stroke="#F9D18A" stroke-width=".9">
+      <rect x="23" y="19" width="8" height="8" rx="1"/><rect x="34" y="19" width="8" height="8" rx="1"/>
+      <rect x="23" y="32" width="8" height="8" rx="1"/><rect x="34" y="32" width="8" height="8" rx="1"/>
+    </g>
+    <path d="M63 30H68" stroke="#F9D18A" stroke-width="1.15" stroke-dasharray="1 2"/>
+    <rect x="69" y="13" width="37" height="35" rx="3.5" fill="#192D3A" stroke="#496477"/>
+    <path d="M74 18V43H101M81 18V43M89 18V43M97 18V43M74 24H101M74 32H101M74 40H101" stroke="#587484" stroke-opacity=".48" stroke-width=".8"/>
+    <path d="M74 38L79 34L83 26L88 33L93 21L97 30L101 26" stroke="#F9D18A" stroke-width="1.6"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600">
+    <text x="142" y="121" fill="#FFE4AF">Edge AI &amp;</text>
+    <text x="142" y="140" fill="#E5EEF5">Inference</text>
+  </g>
+
+  <!-- Remote sensing: multispectral image stack with a segmented terrain area. -->
+  <g transform="translate(326 99)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 41L48 60L96 39M9 32L48 51L96 30" stroke="#8AC9AE" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M9 22L49 4L96 22L48 43Z" fill="#1A3F41" stroke="#A3E5B0" stroke-width="1.5"/>
+    <g stroke="#A3E5B0" stroke-width=".9" stroke-opacity=".63">
+      <path d="M20 27L60 10M32 33L73 15M44 40L85 20M23 16L62 36M35 11L74 31M48 5L87 26"/>
+      <path d="M23 23L33 20L42 22L44 26L57 28L65 24L74 24L83 21" stroke-dasharray="2 2"/>
+    </g>
+    <path d="M41 18L54 13L65 17L62 22L71 25L58 31L45 28L48 23Z" fill="#F9D18A" fill-opacity=".4" stroke="#F9D18A" stroke-width="1.2"/>
+    <path d="M9 22V41M48 43V60M96 22V39" stroke="#8AC9AE" stroke-opacity=".6" stroke-width="1.1"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600">
+    <text x="442" y="121" fill="#C4F3CD" font-size="16">Remote Sensing &amp;</text>
+    <text x="442" y="140" fill="#E5EEF5" font-size="14">Multispectral Imaging</text>
+  </g>
+
+  <!-- Healthcare AI: medical data, predictive trend and biomedical network. -->
+  <g transform="translate(625 98)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="3" width="59" height="55" rx="5" fill="#253344" stroke="#F9B5CE" stroke-width="1.3"/>
+    <g stroke="#F9B5CE" stroke-width="1.5">
+      <path d="M13 10V24M6 17H20"/>
+      <path d="M26 12H53M26 18H47" stroke-opacity=".6" stroke-width="1.2"/>
+      <path d="M10 34H52M10 34V49H52" stroke-opacity=".36" stroke-width=".8"/>
+      <path d="M10 46L18 41L24 45L32 35L39 39L45 30L52 33" stroke-width="1.7"/>
+    </g>
+    <g stroke="#F9B5CE" stroke-width="1.1" stroke-opacity=".76">
+      <path d="M61 29H68M76 12L94 18L104 35L86 48L71 35L76 12M76 12L86 48M94 18L71 35"/>
+    </g>
+    <g fill="#F9B5CE" stroke="#F9B5CE" stroke-width=".8">
+      <circle cx="76" cy="12" r="2.7"/><circle cx="94" cy="18" r="3"/><circle cx="104" cy="35" r="2.5"/>
+      <circle cx="86" cy="48" r="2.7"/><circle cx="71" cy="35" r="2.6"/><circle cx="85" cy="29" r="3.1" fill="#344153"/>
+    </g>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600">
+    <text x="742" y="121" fill="#FFD4E3">Healthcare &amp;</text>
+    <text x="742" y="140" fill="#E5EEF5">Biomedical AI</text>
   </g>
 </svg>

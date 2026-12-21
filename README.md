@@ -6,7 +6,7 @@
 
 Computer Vision · Edge AI · Robotics & Autonomous Systems
 
-<img src="./assets/research-strip.svg" alt="Technical illustrations of LiDAR-based 3D perception, structured neural network pruning and edge processor inference" width="900">
+<img src="./assets/research-strip.svg" alt="Six research areas: 2D and 3D perception, robotics and autonomy, model compression, edge AI and inference, remote sensing and multispectral imaging, and healthcare and biomedical AI" width="900">
 
 [![Website](https://img.shields.io/badge/Website-0F766E?style=flat-square)](https://ghimiredeepak.com.np/) [![Publications](https://img.shields.io/badge/Publications-334155?style=flat-square)](https://ghimiredeepak.com.np/publications.html) [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-334155?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=pkJSvXwAAAAJ&hl=en) [![ORCID](https://img.shields.io/badge/ORCID-334155?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-8940-8739) [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-334155?style=flat-square&logo=huggingface&logoColor=white)](https://huggingface.co/ghimiredhikura) [![LinkedIn](https://img.shields.io/badge/LinkedIn-334155?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ghimire-deepak/)
 
