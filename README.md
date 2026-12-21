@@ -63,7 +63,7 @@ I hold a Ph.D. in Computer Science and Engineering from Jeonbuk National Univers
 
 ## 🛠️ Currently building
 
-**[SajiloDesk](https://sajilodesk.com/en/)** · Creator & Developer · In active development
+<a href="https://sajilodesk.com/en/"><img src="./assets/sajilodesk-logo.png" width="40" height="40" align="absmiddle" alt="">&nbsp;<strong>SajiloDesk</strong></a> · Creator & Developer · In active development
 
 A free bilingual platform for everyday digital tools, Nepal's calendar, and practical guides for life and study abroad, with source-linked AI assistance.
 
