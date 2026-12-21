@@ -1,191 +1,37 @@
 <div align="center">
 
-# Hi, I'm Deepak Ghimire 👋
+# Deepak Ghimire, Ph.D.
 
-### Computer Vision · 3D Perception · Efficient AI · Model Compression
+**Senior Research Engineer · Korea Electronics Technology Institute (KETI), South Korea**
 
-[![GitHub](https://img.shields.io/badge/GitHub-ghimiredhikura-181717?style=flat&logo=github)](https://github.com/ghimiredhikura)
-[![Website](https://img.shields.io/badge/Website-ghimiredeepak.com.np-0F766E?style=flat)](https://ghimiredeepak.com.np/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Deepak%20Ghimire-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/ghimire-deepak/)
-[![Email](https://img.shields.io/badge/Email-ghmdeepak%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ghmdeepak@gmail.com)
-[![Affiliation](https://img.shields.io/badge/KETI-Senior%20Research%20Engineer-blue?style=flat)](https://www.keti.re.kr/eng/)
+Computer Vision · Edge AI · Robotics & Autonomous Systems
 
-</div>
+[![Website](https://img.shields.io/badge/Website-0F766E?style=flat-square)](https://ghimiredeepak.com.np/) [![Publications](https://img.shields.io/badge/Publications-334155?style=flat-square)](https://ghimiredeepak.com.np/publications.html) [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-334155?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=pkJSvXwAAAAJ&hl=en) [![ORCID](https://img.shields.io/badge/ORCID-334155?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-8940-8739) [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-334155?style=flat-square&logo=huggingface&logoColor=white)](https://huggingface.co/ghimiredhikura) [![LinkedIn](https://img.shields.io/badge/LinkedIn-334155?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ghimire-deepak/)
 
----
-
-## About Me
-
-I am a **Senior Research Engineer at Korea Electronics Technology Institute (KETI), South Korea**, working at the intersection of **computer vision, 3D perception, deep learning, and efficient AI systems**.
-
-My research focuses on building practical and deployable AI models for real-world perception problems, including **LiDAR-based 3D object detection**, **semantic segmentation**, **model compression**, **real-time inference**, and **vision systems for autonomous and industrial applications**.
-
-I am especially interested in methods that are not only accurate, but also **lightweight, robust, and deployable on edge devices**.
-
----
-
-<details>
-<summary><strong>Research Interests</strong></summary>
-
-<br />
-
-<table>
-<tr>
-<td width="50%">
-
-### 3D Perception & Autonomous Systems
-- LiDAR-only 3D object detection
-- Point-cloud representation learning
-- BEV-based perception
-- Edge deployment for 3D detection
-- Autonomous driving and robotics perception
-
-</td>
-<td width="50%">
-
-### Efficient & Practical AI
-- Structured pruning and model compression
-- Lightweight deep learning
-- Real-time computer vision
-- TensorRT / CUDA-based inference
-- Robust detection under real-world conditions
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### Computer Vision Applications
-- Semantic segmentation
-- Fire and smoke detection
-- Road surface reconstruction
-- Agricultural and industrial vision systems
-- Multi-spectral and RGB/NIR image modeling
-
-</td>
-<td width="50%">
-
-### Research Engineering
-- PyTorch-based model development
-- Dataset preparation and annotation pipelines
-- Benchmarking and ablation studies
-- Reproducible training/evaluation workflows
-- Scientific writing and experiment reporting
-
-</td>
-</tr>
-</table>
-
-</details>
-
----
-
-<details>
-<summary><strong>Current Focus</strong></summary>
-
-<br />
-
-- Developing **efficient LiDAR-only 3D object detection** methods for edge deployment.
-- Designing **lightweight and real-time perception models** for autonomous and industrial systems.
-- Exploring **structured pruning** and stability-driven subnetwork search for efficient neural networks.
-- Building robust **fire/smoke detection and temporal verification** pipelines for real-world surveillance video.
-
-</details>
-
----
-
-<details>
-<summary><strong>Selected Research Themes</strong></summary>
-
-<br />
-
-| Theme | What I Work On |
-|---|---|
-| **LiDAR 3D Detection** | PointPillars, CenterPoint, Voxel-RCNN, TED-style models, BEV representations, edge-efficient 3D detection |
-| **Model Compression** | Structured pruning, lightweight CNN/Transformer models, efficient inference, accuracy-speed trade-off |
-| **Real-Time Vision** | YOLO-based detection/segmentation, TensorRT deployment, FPS benchmarking, embedded inference |
-| **Vision for Safety** | Fire/smoke detection, false-alarm reduction, temporal verification, hard-negative learning |
-| **Applied AI Systems** | Industrial vision, agricultural segmentation, stereo/depth perception, robotics perception |
-
-</details>
-
----
-
-## Tech Stack
-
-<div align="center">
-
-### Core Focus
-![LiDAR](https://img.shields.io/badge/LiDAR-3D%20Detection-0F766E?style=for-the-badge)
-![BEV](https://img.shields.io/badge/BEV-Perception-0E7490?style=for-the-badge)
-![Compression](https://img.shields.io/badge/Model-Compression-1D4ED8?style=for-the-badge)
-![Pruning](https://img.shields.io/badge/Structured-Pruning-CA8A04?style=for-the-badge)
-![Realtime](https://img.shields.io/badge/Real--Time-Vision-374151?style=for-the-badge)
-
-### Core Stack
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![OpenPCDet](https://img.shields.io/badge/OpenPCDet-LiDAR%203D-15803D?style=for-the-badge)
-![MMDetection3D](https://img.shields.io/badge/MMDetection3D-3D%20Vision-2563EB?style=for-the-badge)
-
-### Deployment & Systems
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![TensorRT](https://img.shields.io/badge/TensorRT-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![NCNN](https://img.shields.io/badge/NCNN-Mobile%20Inference-DC2626?style=for-the-badge)
-![Jetson](https://img.shields.io/badge/NVIDIA-Jetson-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![ROS2](https://img.shields.io/badge/ROS2-Robotics-22314E?style=for-the-badge&logo=ros&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+**15+ years** in research and engineering · [**2,100+ citations** · **h-index 20**](https://scholar.google.com/citations?user=pkJSvXwAAAAJ&hl=en)
 
 </div>
 
 ---
 
-## GitHub Overview
+I develop practical AI systems that combine images, video and sensor data for robotics, autonomous vehicles, industrial safety, agriculture and healthcare. My research focuses on 2D/3D perception, efficient neural networks and real-time inference on edge devices.
 
-<div align="center">
+I hold a Ph.D. in Computer Science and Engineering from Jeonbuk National University and previously served as a research professor at Soongsil University.
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ghimiredhikura&theme=github" alt="GitHub profile summary" />
+## Selected open research
 
-<br />
+| Research area | Selected projects |
+| :--- | :--- |
+| **Model compression** | [OCSPruner](https://github.com/ghimiredhikura/OCSPruner) (WACV 2026), [LAASP](https://github.com/ghimiredhikura/laasp-filter-pruning) and [MSVFP](https://github.com/ghimiredhikura/msvsp-filter-pruning) — structured pruning and network acceleration |
+| **3D perception** | [Complex-YOLOv3](https://github.com/ghimiredhikura/Complex-YOLOv3) and [KITTI Point Cloud Utils](https://github.com/ghimiredhikura/KITTI-Point-Cloud-Utils) — LiDAR-based detection and visualization |
+| **Edge AI** | [ARM Runtime Selection](https://github.com/ghimiredhikura/arm-edge-runtime-selection) and [Concurrent Vision](https://github.com/ghimiredhikura/arm-vision-limits) — inference benchmarking on embedded platforms |
+| **Vision for safety** | [STV-FSANet](https://github.com/ghimiredhikura/STV-FSANet) (Sensors, 2026) — temporal verification of fire and smoke alarms |
+| **Remote sensing** | [DCAP](https://github.com/ghimiredhikura/DCAP) and [GeoBASP](https://github.com/ghimiredhikura/GeoBASP) — efficient landslide segmentation |
+| **Applied machine learning** | [Rheumatoid arthritis assessment](https://github.com/ghimiredhikura/cdai-das28-crp-nepal) (Scientific Reports, 2026) and [Nepal industrial replacement gap](https://github.com/ghimiredhikura/industrial-replacement-gap-nepal) — reproducible data analysis |
+| **Research resources** | [Awesome Pruning](https://github.com/ghimiredhikura/Awesome-Pruning) and [LiDAR-Only 3D Detection](https://github.com/ghimiredhikura/Awasome-LiDAR-Only-3D-Detection) — curated literature and code collections |
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ghimiredhikura&theme=github" alt="Top languages by repository" />
-<img width="49%" src="https://streak-stats.demolab.com?user=ghimiredhikura&hide_border=true" alt="GitHub contribution streak" />
+## Research tools
 
-</div>
+`Python` · `C/C++` · `PyTorch` · `OpenCV` · `OpenPCDet` · `MMDetection3D` · `ONNX Runtime` · `TensorRT` · `ROS` · `Jetson` · `ARM`
 
----
-
-## Collaboration
-
-I am open to collaboration in:
-
-- LiDAR-only 3D object detection and point-cloud perception
-- Lightweight deep learning and model compression
-- Real-time computer vision for edge AI
-- Fire/smoke detection and robust visual surveillance
-- Applied AI for autonomous, industrial, and agricultural systems
-
----
-
-## Contact
-
-<div align="center">
-
-**Let’s connect and collaborate on practical AI research.**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ghimire-deepak/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/ghimiredhikura)
-[![Gmail](https://img.shields.io/badge/Email-ghmdeepak%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ghmdeepak@gmail.com)
-
-</div>
-
----
-
-<div align="center">
-
-_“Building efficient, reliable, and deployable AI systems for real-world perception.”_
-
-</div>
+**Open to research collaboration** in efficient computer vision, 3D perception and deployable AI. [Get in touch](mailto:ghmdeepak@gmail.com) or explore my [full publication list](https://ghimiredeepak.com.np/publications.html).
