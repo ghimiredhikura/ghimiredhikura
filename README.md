@@ -29,8 +29,14 @@ I hold a Ph.D. in Computer Science and Engineering from Jeonbuk National Univers
 | <img src="./assets/icons/edge.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;**Edge&nbsp;AI** | [ARM Runtime Selection](https://github.com/ghimiredhikura/arm-edge-runtime-selection) and [Concurrent Vision](https://github.com/ghimiredhikura/arm-vision-limits) — inference benchmarking on embedded platforms |
 | <img src="./assets/icons/safety.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;**Vision&nbsp;for&nbsp;safety** | [STV-FSANet](https://github.com/ghimiredhikura/STV-FSANet) (Sensors, 2026) — temporal verification of fire and smoke alarms |
 | <img src="./assets/icons/remote-sensing.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;**Remote&nbsp;sensing** | [DCAP](https://github.com/ghimiredhikura/DCAP) and [GeoBASP](https://github.com/ghimiredhikura/GeoBASP) — efficient landslide segmentation |
-| <img src="./assets/icons/applied-ml.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;**Applied&nbsp;machine&nbsp;learning** | [Rheumatoid arthritis assessment](https://github.com/ghimiredhikura/cdai-das28-crp-nepal) (Scientific Reports, 2026) and [Nepal industrial replacement gap](https://github.com/ghimiredhikura/industrial-replacement-gap-nepal) — reproducible data analysis |
+| <img src="./assets/icons/applied-ml.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;**Applied&nbsp;ML** | [Rheumatoid arthritis assessment](https://github.com/ghimiredhikura/cdai-das28-crp-nepal) (Scientific Reports, 2026) and [Nepal industrial replacement gap](https://github.com/ghimiredhikura/industrial-replacement-gap-nepal) — reproducible data analysis |
 | <img src="./assets/icons/resources.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;**Research&nbsp;resources** | [Awesome Pruning](https://github.com/ghimiredhikura/Awesome-Pruning) and [LiDAR-Only 3D Detection](https://github.com/ghimiredhikura/Awasome-LiDAR-Only-3D-Detection) — curated literature and code collections |
+
+## 🛠️ Currently building
+
+**[SajiloDesk](https://sajilodesk.com/en/)** · Creator & Developer · In active development
+
+A free bilingual platform for everyday digital tools, Nepal's calendar, and practical guides for life and study abroad, with source-linked AI assistance.
 
 ## Research tools
 
