@@ -5,9 +5,10 @@
 ### Computer Vision · 3D Perception · Efficient AI · Model Compression
 
 [![GitHub](https://img.shields.io/badge/GitHub-ghimiredhikura-181717?style=flat&logo=github)](https://github.com/ghimiredhikura)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Deepak%20Ghimire-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/ghimire2421/)
+[![Website](https://img.shields.io/badge/Website-ghimiredeepak.com.np-0F766E?style=flat)](https://ghimiredeepak.com.np/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Deepak%20Ghimire-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/ghimire-deepak/)
 [![Email](https://img.shields.io/badge/Email-ghmdeepak%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ghmdeepak@gmail.com)
-[![Affiliation](https://img.shields.io/badge/KETI-Researcher-blue?style=flat)](https://www.keti.re.kr/eng/)
+[![Affiliation](https://img.shields.io/badge/KETI-Senior%20Research%20Engineer-blue?style=flat)](https://www.keti.re.kr/eng/)
 
 </div>
 
@@ -15,7 +16,7 @@
 
 ## About Me
 
-I am a **Researcher at Korea Electronics Technology Institute (KETI), South Korea**, working at the intersection of **computer vision, 3D perception, deep learning, and efficient AI systems**.
+I am a **Senior Research Engineer at Korea Electronics Technology Institute (KETI), South Korea**, working at the intersection of **computer vision, 3D perception, deep learning, and efficient AI systems**.
 
 My research focuses on building practical and deployable AI models for real-world perception problems, including **LiDAR-based 3D object detection**, **semantic segmentation**, **model compression**, **real-time inference**, and **vision systems for autonomous and industrial applications**.
 
@@ -175,7 +176,7 @@ I am open to collaboration in:
 
 **Let’s connect and collaborate on practical AI research.**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ghimire2421/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ghimire-deepak/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/ghimiredhikura)
 [![Gmail](https://img.shields.io/badge/Email-ghmdeepak%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ghmdeepak@gmail.com)
 
